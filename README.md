@@ -1,7 +1,11 @@
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/CCyhu/best-space-exploration-game-20261204-1200/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/CCyhu/best-space-exploration-game-20261204-1200/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 # STARDRIFT — Chart the Ember Reach
 
 A complete, original space exploration game for the make.fun bounty
-"Make the best space exploration game" (`best-space-exploration-game-20261204-1200`).
+[Make the best space exploration game](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
 Fly a survey ship across the Ember Reach: thrust with WASD or arrows,
 scan with SPACE, dock slow to harvest, and chart all ten planets plus
