@@ -1,3 +1,9 @@
+// STARDRIFT hand-in: this program is the entrypoint that hands the game in.
+// It copies the finished game/ (STARDRIFT, the Ember Reach survey) and the
+// four staged screenshots/ beside this file into /output, then writes the
+// dossier.json the judge reads, using the kit's vendored makefun-game.ts
+// library unchanged. Nothing here is generated at build time: the game
+// files and the screenshots are the ones committed in this repository.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
